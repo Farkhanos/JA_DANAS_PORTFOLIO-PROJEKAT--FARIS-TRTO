@@ -1,0 +1,5 @@
+1. Uvećavanje slika za 10% uz animaciju od 0,3 sekunde pri prelasku mišem.
+2. Link „Vrati na vrh“ u podnožju stranica.
+3. Proširivi opisi projekata pomoću HTML elemenata details i summary.
+4. Brza navigacija za direktan prelazak između sekcija stranice.
+5. Objašnjenje skraćenica pomoću HTML elementa abbr i atributa title.
